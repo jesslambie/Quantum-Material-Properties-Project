@@ -1,4 +1,5 @@
 # Band Gap of Quantum Materials
+Project Presentation Link: https://drive.google.com/file/d/1DAcIBqKlJoNNLMzJaZficqNg7IkOnm-2/view?usp=sharing
 1. Project Overview:
 This is the second project for AISCI 290A. It analyzes chemical structure and composition features that is used to predict the band gap of a material. The research question for this project is: Can machine learning models accurately predict the band gap of quantum materials using their structural features, and what features are important for prediction accuracy?
 2. Dataset and Processing:
